@@ -1,9 +1,9 @@
 # Aster.Hyphen
 
 Hey, I am Ahmed.- <br>
-3rd year - Information Science & Engineering<br>
+In 3rd year of Information Science & Engineering<br>
 > I build things to learn a new skill, experiment to make stupid things or to help me make my life easier.<br>
-> My account comprises of majority of my projects, may  it be personal or college related. 
+> My account comprises of majority of my projects, may  it be personal or college related.
 
 ---
 

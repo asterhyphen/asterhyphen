@@ -1,25 +1,18 @@
+## Hey there 👋
+
 ![Ahmed Siddiqua](Banner.png)
-# Aster.Hyphen
 
-Hey, I am Ahmed.- <br>
-3rd Year Information Science Engineering Student<br>
-> I build things to learn a new skill, experiment to make stupid things or to help me make my life easier.<br>
-> My account comprises of majority of my projects, may  it be personal or college related.
+I'm Ahmed, a third-year **Information Science and Engineering** student who loves building things.
 
----
+I build projects to learn new skills, experiment with ideas (sometimes stupid), and create tools that make my life easier.
 
-### GitHub Stats
+Most of my repositories consist of personal experiments, side projects, and college-related work. I create because I believe that making is the best form of learning.
 
-<div align="center">
+--- 
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=asterhyphen&theme=tokyonight" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asterhyphen&theme=tokyonight" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asterhyphen&theme=tokyonight" />
+### Connect 
 
-</div>
+- [LinkedIn](https://www.linkedin.com/in/ahmed-s-284bb7359)
+- [Website](https://asterhyphen.xyz/)
 
-<div>
-  [Linkedin](https://www.linkedin.com/in/ahmed-s-284bb7359) <br>
-  [Website](https://asterhyphen.xyz/)
-</div>
 ---

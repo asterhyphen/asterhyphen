@@ -1,4 +1,4 @@
-![Ahmed Siddiqua](banner.png)
+![Ahmed Siddiqua](Banner.png)
 # Aster.Hyphen
 
 Hey, I am Ahmed.- <br>

@@ -17,5 +17,8 @@ Hey, I am Ahmed.- <br>
 
 </div>
 
-
+<div>
+  [Linkedin](https://www.linkedin.com/in/ahmed-s-284bb7359) <br>
+  [Website](https://asterhyphen.xyz/)
+</div>
 ---

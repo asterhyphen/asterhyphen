@@ -11,8 +11,6 @@ Most of my repositories consist of personal experiments, side projects, and coll
 --- 
 
 ### Connect 
-
-- [LinkedIn](https://www.linkedin.com/in/ahmed-s-284bb7359)
-- [Website](https://asterhyphen.xyz/)
+[LinkedIn](https://www.linkedin.com/in/ahmed-s-284bb7359) [Website](https://asterhyphen.xyz/)
 
 ---
